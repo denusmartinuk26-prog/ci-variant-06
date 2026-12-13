@@ -12,7 +12,7 @@ public class PhoneValidator {
             );
         }
 
-        return phone.matches("\\+380\\d{9}");
+        return phone.matches("\\+381\\d{9}");
     }
 
     // Нормалізація номера телефону
