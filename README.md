@@ -16,3 +16,9 @@ Ukrainian mobile phone numbers.
 - Maven
 - JUnit 5
 - GitHub Actions
+
+## Variant
+
+This project implements variant 6.
+PhoneValidator validates and normalizes
+Ukrainian mobile phone numbers.
